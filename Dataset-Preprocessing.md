@@ -15,5 +15,5 @@ The `classes.names` file is expected to contain all of the classes names, with o
 
 
 <p align="right">
-    <a href="../wiki/Checking">Next page</a>
+    <a href="../wiki/Training">Next page</a>
 </p>
