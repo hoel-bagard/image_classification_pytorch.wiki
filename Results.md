@@ -1,6 +1,6 @@
 If the config is set to use TensorBoard, then a TensorBoard folder will be generated. In it you can find metrics, images and network graphs. 
 
-TensorBoard Images
+TensorBoard Images\
 TODO: put a TB screenshot
 ![imgs]()
 
