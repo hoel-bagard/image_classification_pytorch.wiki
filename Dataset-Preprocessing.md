@@ -1,4 +1,4 @@
-## Merging files
+## Labelling files
 The `label_imgs.py` script can be used to sort images for binary classification. To use it, just give it an input and output paths, it will then display the images one by one with the instructions.
 
 ## Splitting data
