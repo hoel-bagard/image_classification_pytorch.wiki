@@ -7,7 +7,7 @@
 
 ### Explanation
 
-• Tests the trained AI on unseen images or on the validation dataset.\
+• Test the trained AI on a test dataset or on the validation dataset.\
 • Get statistics and insights on how the model performs.
 
 <p align="right">
