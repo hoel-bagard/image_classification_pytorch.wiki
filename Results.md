@@ -2,14 +2,14 @@ If the config is set to use TensorBoard, then a TensorBoard folder will be gener
 
 TensorBoard Images\
 TODO: put a TB screenshot
-![imgs]()
+
 
 Metric Graphs             |  Network Graph
 :-------------------------:|:-------------------------:
 TODO: put a TB screenshot  |  TODO: put a TB screenshot
 
 
-To use TensorBoard, go to your TensorBoard folder and use the following command: tensorboard --logdir . --samples_per_plugin=images=100
+To use TensorBoard, go to your TensorBoard folder and use the following command: `tensorboard --logdir . --samples_per_plugin=images=100`
 
 
 <p align="right">
